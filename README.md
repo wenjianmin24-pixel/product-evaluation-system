@@ -35,7 +35,7 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/<your-username>/product-evaluation-system.git
+git clone https://github.com/wenjianmin24-pixel/product-evaluation-system.git
 cd product-evaluation-system
 
 # 运行测试 (核心交付!)
